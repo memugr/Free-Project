@@ -6,11 +6,11 @@
  
 **Free Project** és un projecte dual format per un joc 2D desenvolupat en Java i una landing page Mobile First creada per presentar-lo de manera atractiva i persuasiva.
  
-- El joc segueix una temàtica personal i està dissenyat d'acord amb el manual d'identitat corporativa creat al mòdul de disseny. Inclou elements multimèdia, interaccions i una experiència visual coherent amb la marca definida.
-
+- El joc 2D segueix una temàtica personal i està dissenyat d'acord amb el manual d'identitat corporativa creat al mòdul de disseny. Inclou elements multimèdia, interaccions i una experiència visual coherent amb la marca definida.
 
 - La landing page té com a objectiu captar l'atenció de l'usuari, explicar la temàtica del joc i conduir-lo a jugar, descarregar o accedir al producte. Està dissenyada amb criteris d'accessibilitat, UX i Mobile First.
 
+[![Repo](https://img.shields.io/badge/GitHub-Veure-181717?style=flat-square&logo=github)](https://github.com/memugr/Portfolio)
  
 ## Objectiu i necessitats
  
@@ -70,7 +70,6 @@ El joc permet explorar una temàtica personal a través d'una experiència inter
 - Estructura accessible i optimitzada
 - Integració d'elements de marca i narrativa
 
- 
 ## Contribució personal al projecte
  
 He participat en totes les fases del projecte, tant tècniques com creatives.
