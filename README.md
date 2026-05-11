@@ -8,9 +8,11 @@
  
 - El joc 2D segueix una temàtica personal i està dissenyat d'acord amb el manual d'identitat corporativa creat al mòdul de disseny. Inclou elements multimèdia, interaccions i una experiència visual coherent amb la marca definida.
 
+[![Repo](https://img.shields.io/badge/GitHub-Animal_Escape-181717?style=flat-square&logo=github)](https://github.com/memugr/animal_escape)
+
 - La landing page té com a objectiu captar l'atenció de l'usuari, explicar la temàtica del joc i conduir-lo a jugar, descarregar o accedir al producte. Està dissenyada amb criteris d'accessibilitat, UX i Mobile First.
 
-[![Repo](https://img.shields.io/badge/GitHub-Veure-181717?style=flat-square&logo=github)](https://github.com/memugr/Portfolio)
+[![Repo](https://img.shields.io/badge/GitHub-Portfolio-181717?style=flat-square&logo=github)](https://github.com/memugr/Portfolio)
  
 ## Objectiu i necessitats
  
